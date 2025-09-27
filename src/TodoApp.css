@@ -1,0 +1,5 @@
+input::placeholder {
+  font-size: 18px; /* increase placeholder size */
+  color: #999;     /* optional color */
+  font-weight: 500; /* optional bold */
+}

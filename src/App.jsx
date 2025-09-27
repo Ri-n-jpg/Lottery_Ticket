@@ -1,12 +1,12 @@
-
-import './App.css'
-import LudoBoard from "./LudoBoard";
+import './App.css';
+import Lottery from "./Lottery.jsx";
 
 function App() {
-return <>
-<LudoBoard />
-  </>;
   
-}
+  return(
+<>
+   <Lottery n={3} winningSum={15} />
+  </>
+)}
 
-export default App
+export default App;
